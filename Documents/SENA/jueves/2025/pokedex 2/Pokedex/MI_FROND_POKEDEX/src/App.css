@@ -1,0 +1,103 @@
+:root {
+  --bg: #f7f8fa;
+  --card-bg: #fff;
+  --primary: #e3350d;
+  --secondary: #386abb;
+  --text-main: #222;
+  --text-secondary: #666;
+  --border: #e0e0e0;
+}
+
+.App {
+  min-height: 100vh;
+  background: var(--bg);
+  color: var(--text-main);
+  padding: 2rem 1rem;
+  text-align: center;
+  font-family: 'Segoe UI', Arial, sans-serif;
+}
+
+.App h1 {
+  font-size: 2.5rem;
+  font-weight: 800;
+  color: var(--primary);
+  margin-bottom: 2rem;
+  letter-spacing: 2px;
+}
+
+input[type="text"] {
+  background: #fff;
+  border: 1.5px solid var(--border);
+  border-radius: 8px;
+  color: var(--text-main);
+  padding: 8px 14px;
+  font-size: 1rem;
+  margin-bottom: 1.5rem;
+  outline: none;
+  transition: border 0.2s;
+  width: 240px;
+  max-width: 90vw;
+}
+input[type="text"]:focus {
+  border: 1.5px solid var(--secondary);
+}
+
+.pokemon-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+  gap: 1.5rem;
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 1.5rem 0;
+}
+
+.pokemon-card {
+  background: var(--card-bg);
+  border: 1.5px solid var(--border);
+  border-radius: 12px;
+  box-shadow: 0 2px 8px #0001;
+  padding: 1.2rem 0.7rem;
+  text-align: center;
+  transition: box-shadow 0.2s, transform 0.2s;
+  cursor: pointer;
+}
+.pokemon-card:hover {
+  box-shadow: 0 4px 16px #386abb22;
+  transform: translateY(-4px) scale(1.03);
+}
+
+.pokemon-card img {
+  width: 80px;
+  height: 80px;
+  object-fit: contain;
+  margin-bottom: 0.7rem;
+  background: #f3f3f3;
+  border-radius: 50%;
+  padding: 6px;
+}
+
+.pokemon-card h2 {
+  font-size: 1.1rem;
+  color: var(--secondary);
+  margin-bottom: 0.3rem;
+  letter-spacing: 1px;
+}
+
+.pokemon-card p {
+  color: var(--text-secondary);
+  font-size: 0.95rem;
+  margin: 0.15rem 0;
+}
+
+@media (max-width: 600px) {
+  .App h1 {
+    font-size: 1.5rem;
+  }
+  .pokemon-card {
+    padding: 0.8rem 0.3rem;
+  }
+  input[type="text"] {
+    font-size: 0.95rem;
+    width: 98vw;
+  }
+}
